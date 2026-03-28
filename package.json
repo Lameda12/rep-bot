@@ -1,0 +1,30 @@
+{
+  "name": "rep-bot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup-webhook": "npx tsx scripts/setup-webhook.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/deepseek": "latest",
+    "@grammyjs/conversations": "latest",
+    "@upstash/redis": "latest",
+    "ai": "latest",
+    "grammy": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "dotenv": "^17.3.1",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}
